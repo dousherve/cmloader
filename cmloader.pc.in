@@ -1,0 +1,11 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+bindir=${exec_prefix}/bin
+includedir=${prefix}/include
+libdir=${exec_prefix}/lib
+
+Name: cmloader
+Description: Command-line tool to download manga from MANGA Plus (C++ version)
+Version: @PROJECT_VERSION@
+URL: https://github.com/hurlenko/mloader
+Requires: protobuf libcurl
